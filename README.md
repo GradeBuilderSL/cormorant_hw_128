@@ -1,4 +1,4 @@
-# Cormorant HW
+# Cormorant HW: Vivado block design for neural networks on the AMD Kria KV260
 
 Vivado 2025.2 block design for the **Xilinx KV260 Starter Kit**
 (xck26-sfvc784-2LV-c). Instantiates four HLS neural-network accelerator IP
@@ -16,7 +16,7 @@ This is the hardware sub-project of [Cormorant](https://github.com/GradeBuilderS
 ## Quick Start
 
 ```bash
-git clone git@github.com:GradeBuilderSL/cormorant_hw_128.git
+git clone https://github.com/GradeBuilderSL/cormorant_hw_128.git
 cd cormorant_hw_128
 ```
 
